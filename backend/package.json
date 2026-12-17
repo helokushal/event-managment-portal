@@ -1,0 +1,34 @@
+{
+  "name": "event-planner-backend",
+  "version": "1.0.0",
+  "description": "Event Planning System Backend — Node.js + Express + MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "prestart": "npm run seed",
+    "start": "node src/server.js",
+    "predev": "npm run seed",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed-database.js",
+    "report:55-page": "node scripts/reports/generate-55-page-report.js",
+    "report:complete": "node scripts/reports/generate-complete-report.js",
+    "report:pdf": "node scripts/reports/render-report-pdf.js"
+  },
+  "keywords": [
+    "event",
+    "planning",
+    "mongodb",
+    "express"
+  ],
+  "author": "EventHub Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.2",
+    "nodemon": "^3.1.11",
+    "puppeteer-core": "^25.10.0"
+  }
+}
